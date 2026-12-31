@@ -114,3 +114,12 @@ section{padding:64px 0}
   .sign-grid{grid-template-columns:1fr}
   .footer__in{flex-direction:column}
 }
+
+/* Scroll-triggered reveal animations */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+.reveal-item{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal-item.is-visible{opacity:1;transform:translateY(0)}
+@media (prefers-reduced-motion:reduce){
+  .reveal,.reveal-item{opacity:1;transform:none;transition:none}
+}
