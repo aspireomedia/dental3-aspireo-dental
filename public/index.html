@@ -19,9 +19,9 @@
       <span class="brand__word">Aspireo Smiles</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="#braces">Braces</a>
+      <a href="#signs">Should I Visit?</a>
       <a href="#gallery">Before &amp; After</a>
-      <a href="#kids">For Kids</a>
+      <a href="#story">A Parent's Story</a>
       <a href="#visit">Visit Us</a>
     </nav>
     <a class="btn btn--primary nav__cta" href="#visit">Book a free consult</a>
@@ -38,33 +38,52 @@
         <p class="lede">From a 4-year-old's first check-up to a teenager's first set of braces, Aspireo Smiles makes the dentist something kids actually ask to go back to.</p>
         <div class="hero__actions">
           <a class="btn btn--primary btn--lg" href="#visit">Book a free consult</a>
-          <a class="btn btn--ghost btn--lg" href="#gallery">See real results</a>
+          <a class="btn btn--ghost btn--lg" href="#signs">Not sure you need a visit?</a>
         </div>
       </div>
-      <div class="hero__art" aria-hidden="true">
-        <div class="blob blob--1"></div>
-        <div class="blob blob--2"></div>
-        <div class="emoji-float emoji-float--1">🦷</div>
-        <div class="emoji-float emoji-float--2">✨</div>
-        <div class="emoji-float emoji-float--3">😁</div>
-      </div>
+      <figure class="hero__photo">
+        <img src="https://images.pexels.com/photos/8260438/pexels-photo-8260438.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="A cheerful child in a dental chair surrounded by dental professionals">
+      </figure>
     </div>
   </section>
 
-  <section class="strip">
-    <div class="wrap strip__in">
-      <span>🎈 Kid-friendly rooms</span>
-      <span>🦷 Free braces consult</span>
-      <span>⏱️ Same-week booking</span>
-      <span>💳 Monthly payment plans</span>
+  <section class="signs" id="signs">
+    <div class="wrap">
+      <h2>When should you actually come in?</h2>
+      <p class="section-lede">Common signs people ignore for too long — if any of these sound familiar, it's worth a visit.</p>
+      <div class="sign-grid">
+        <div class="sign-card">
+          <span class="sign-card__icon">😣</span>
+          <h3>Ongoing tooth pain</h3>
+          <p>Pain that comes and goes for more than a few days usually means something needs attention, not just painkillers.</p>
+        </div>
+        <div class="sign-card">
+          <span class="sign-card__icon">🩸</span>
+          <h3>Bleeding or swollen gums</h3>
+          <p>A common early sign of gum disease — easy to treat now, harder to reverse later.</p>
+        </div>
+        <div class="sign-card">
+          <span class="sign-card__icon">🦷</span>
+          <h3>Crowded or shifting teeth</h3>
+          <p>The earlier we assess bite issues in kids and teens, the simpler the fix tends to be.</p>
+        </div>
+        <div class="sign-card">
+          <span class="sign-card__icon">😬</span>
+          <h3>Self-conscious about your smile</h3>
+          <p>Whitening, bonding or aligners can often fix this faster and more affordably than people expect.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="braces" id="braces">
     <div class="wrap braces__grid">
+      <figure class="braces__photo">
+        <img src="https://images.pexels.com/photos/6529107/pexels-photo-6529107.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Orthodontic procedure in progress">
+      </figure>
       <div>
-        <h2>Braces &amp; aligners that fit your life, not just your teeth.</h2>
-        <p class="section-lede">We offer three paths depending on age, budget and how visible you want treatment to be — all with monthly payment plans.</p>
+        <h2>Braces &amp; aligners that fit your life.</h2>
+        <p class="section-lede">Three paths depending on age, budget and how visible you want treatment to be — all with monthly payment plans.</p>
         <div class="path-list">
           <div class="path-item">
             <span class="path-item__badge">Metal</span>
@@ -89,16 +108,6 @@
           </div>
         </div>
       </div>
-      <div class="braces__card">
-        <h3>Free braces consultation includes:</h3>
-        <ul>
-          <li>Digital scan &amp; bite assessment</li>
-          <li>Treatment timeline estimate</li>
-          <li>Payment plan options</li>
-          <li>No obligation to start same day</li>
-        </ul>
-        <a class="btn btn--primary btn--block" href="#visit">Claim free consult</a>
-      </div>
     </div>
   </section>
 
@@ -107,10 +116,10 @@
       <h2>Real results, shown honestly.</h2>
       <p class="section-lede">Drag the slider to see a 14-month clear-aligner case from one of our patients (shown with permission, concept illustration).</p>
       <div class="slider" id="ba-slider">
-        <div class="slider__before">
-          <span class="slider__tag">Before</span>
-        </div>
+        <img class="slider__before" src="https://images.pexels.com/photos/7800560/pexels-photo-7800560.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Before orthodontic treatment">
+        <span class="slider__tag">Before</span>
         <div class="slider__after" id="ba-after">
+          <img src="https://images.pexels.com/photos/12917374/pexels-photo-12917374.jpeg?auto=compress&cs=tinysrgb&w=900" alt="After orthodontic treatment">
           <span class="slider__tag slider__tag--after">After</span>
         </div>
         <div class="slider__handle" id="ba-handle" aria-hidden="true">↔</div>
@@ -119,9 +128,21 @@
     </div>
   </section>
 
+  <section class="story" id="story">
+    <div class="wrap story__grid">
+      <figure class="story__photo">
+        <img src="https://images.pexels.com/photos/12917374/pexels-photo-12917374.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Child and dentist smiling with thumbs up">
+      </figure>
+      <div class="story__copy">
+        <span class="story__kicker">A parent's story</span>
+        <blockquote>"My son used to cry before every dentist visit. The team here let him hold the mirror and explained everything in kid-language. He asked when he gets to go back."</blockquote>
+        <p class="story__attrib">— Rina T., parent of a 6-year-old patient</p>
+      </div>
+    </div>
+  </section>
+
   <section class="kids" id="kids">
     <div class="wrap kids__grid">
-      <div class="kids__art" aria-hidden="true">🧒🦷🎈</div>
       <div>
         <h2>First dentist visits, done right.</h2>
         <p class="section-lede">Our kids' room has its own entrance, a tablet wall, and dentists trained specifically to make a first visit calm instead of scary. We recommend starting by age 3.</p>
@@ -132,6 +153,9 @@
           <li>Cavity-prevention sealants from age 6</li>
         </ul>
       </div>
+      <figure class="kids__photo">
+        <img src="https://images.pexels.com/photos/8260439/pexels-photo-8260439.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Child during a routine check-up">
+      </figure>
     </div>
   </section>
 
@@ -180,6 +204,11 @@
     <p>© 2026 Aspireo Smiles — a template concept by <a href="https://www.aspireomedia.com">Aspireo Media</a></p>
   </div>
 </footer>
+
+<div class="floating-contacts" aria-label="Contact options">
+  <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+  <a href="tel:+6281234567890" aria-label="Call">📞</a>
+</div>
 
 <script src="app.js"></script>
 </body>
